@@ -11,7 +11,17 @@ h1{
     margin: 33px auto;
     border-radius: 10px;
     border-style: 2px solid black;
-    font-family:'Courier New', Courier, monospace
+    font-family:'Courier New', Courier, monospace;
+    padding: 10px 10px
+}
+
+h2{
+    text-align: left;
+    color: black;
+    width: 33%;
+    font-family:'Courier New', Courier, monospace;
+    padding: 10px 10px;
+    margin: 10px 0;
 }
 
 .list { 
@@ -21,8 +31,10 @@ h1{
     margin: 33px auto;
     padding: 10px 60px;
     text-align: center;
-    width: 100px;
-    display: block
+    width: auto;
+    display: block;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
 }
 
 a {
@@ -30,10 +42,26 @@ a {
     color: white; 
     background-color: #1677dd;
     margin: 10px auto;
-    display:block;
-    padding: 10px 1px;
+    display: block;
+    padding: 10px 10px;
     width: 150px;
     border-radius: 10px
+    text-align: center;
+    font-size: 20px;
+}
+
+a.home{
+    text-decoration: none;
+    color: white; 
+    background-color: #1677dd;
+    margin: 10px auto;
+    display: block;
+    padding: 10px 10px;
+    width: 150px;
+    border-radius: 10px
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
 }
 
 a:hover {
